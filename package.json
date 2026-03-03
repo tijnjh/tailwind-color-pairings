@@ -1,6 +1,6 @@
 {
   "name": "tailwind-color-pairings",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Tailwind CSS color pairings for light/dark mode using light-dark()",
   "style": "./dist/index.css",
   "files": [
